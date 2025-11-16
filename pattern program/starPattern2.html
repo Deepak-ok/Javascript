@@ -1,0 +1,15 @@
+<script>
+    var x=5
+    for(let i=1; i<=x;i++) //loop for rows
+     {
+        for(let k=1; k<=5-i;k++) //this loop for spaces
+        {
+            document.write("&nbsp;&nbsp") //&nbsp is used for space
+        }
+        for(let j=1; j<=i;j++) //this loop for columns
+     {
+        document.write("*")
+     }
+     document.write("<br/>") //printing line break statement
+     }
+</script>
